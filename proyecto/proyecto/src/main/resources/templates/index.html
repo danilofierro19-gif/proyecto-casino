@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casino Dorado - Inicio</title>
+<link rel="stylesheet" th:href="@{/css/bootstrap.min.css}">
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" th:href="@{/}">🎰 CASINO DORADO</a>
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fw-bold" th:href="@{/}">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" th:href="@{/catalogo}">Premios y Categorías</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center text-white">
+        <div class="container">
+            <h1 class="display-3 fw-bold text-warning">¡Bienvenido al Casino Dorado!</h1>
+            <p class="lead text-light">Vive la emoción del juego con total seguridad, controla tus créditos y canjea premios exclusivos.</p>
+            <a th:href="@{/catalogo}" class="btn btn-gold btn-lg px-4 mt-3 shadow">Explorar Catálogo de Premios</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-5 text-warning fw-bold">Nuestras Salas de Juego Disponibles</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card card-juego text-white h-100 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="fs-1 mb-3">🎰</div>
+                        <h3 class="card-title text-warning h4">Máquinas Tragamonedas</h3>
+                        <p class="card-text text-muted">Prueba tu suerte en nuestros sistemas clásicos y gana botes progresivos acumulados.</p>
+                        <a href="#" class="btn btn-outline-warning btn-sm mt-3 px-3">Entrar a la Sala</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-juego text-white h-100 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="fs-1 mb-3">🃏</div>
+                        <h3 class="card-title text-warning h4">Mesas de Blackjack</h3>
+                        <p class="card-text text-muted">Aplica tu mejor estrategia matemática frente al crupier buscando sumar los 21 puntos.</p>
+                        <a href="#" class="btn btn-outline-warning btn-sm mt-3 px-3">Entrar a la Sala</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-juego text-white h-100 shadow-sm">
+                    <div class="card-body text-center p-4">
+                        <div class="fs-1 mb-3">🎡</div>
+                        <h3 class="card-title text-warning h4">Ruleta en Vivo</h3>
+                        <p class="card-text text-muted">Haz tus apuestas a pleno, cuadro, color o par/impar y observa el giro de la fortuna.</p>
+                        <a href="#" class="btn btn-outline-warning btn-sm mt-3 px-3">Entrar a la Sala</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-4 bg-dark text-muted border-top border-secondary mt-5">
+        <p class="mb-0">© 2026 Casino Dorado. Proyecto Final de Desarrollo de Software - ITQ. Todos los derechos reservados.</p>
+    </footer>

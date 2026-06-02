@@ -1,0 +1,54 @@
+/* Estilos Generales estilo Casino Dark Mode */
+body {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Barra de Navegación */
+.navbar {
+    background-color: #1a1a1a;
+    border-bottom: 2px solid #ffd700;
+}
+
+.navbar-brand, .nav-link {
+    color: #ffd700 !important;
+}
+
+/* Banner de Bienvenida (Hero Section) */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?q=80&w=1200') no-repeat center center/cover;
+    padding: 100px 0;
+    border-bottom: 2px solid #333;
+}
+
+/* Botón Dorado */
+.btn-gold {
+    background-color: #ffd700;
+    color: #000;
+    font-weight: bold;
+}
+
+.btn-gold:hover {
+    background-color: #e6c200;
+    color: #000;
+}
+
+/* Tarjetas de Juegos y Premios */
+.card-juego, .card-premio {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card-juego:hover, .card-premio:hover {
+    transform: scale(1.05);
+    border-color: #ffd700;
+}
+
+/* Etiquetas de Categoría */
+.badge-categoria {
+    background-color: #ffd700;
+    color: #000;
+    font-weight: bold;
+}

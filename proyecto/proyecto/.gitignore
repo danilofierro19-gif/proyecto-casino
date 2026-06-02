@@ -1,0 +1,7 @@
+target/
+.settings/
+.classpath
+.project
+.factorypath
+.HELP.md
+resources.zip
